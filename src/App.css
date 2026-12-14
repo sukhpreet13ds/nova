@@ -121,8 +121,58 @@ body {
   .hero-subtitle {
     font-size: 22px;
   }
-  .hero-cta{
+
+  .hero-cta {
     font-size: 18px;
+  }
+
+  .new-arrivals-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .favourite-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .happy-grid,
+  .faq-container,
+  .delivery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .smiles-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 14px;
+    padding-bottom: 8px;
+  }
+
+  .smiles-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .smiles-card {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+
+  .newsletter-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .newsletter-right {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
   }
 }
 
@@ -209,6 +259,92 @@ body {
     height: 70px;
   }
 
+  .new-arrivals-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .new-arrivals-text {
+    font-size: 1.45rem;
+  }
+
+  .favourite-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .favourite-heading,
+  .happy-heading,
+  .smiles-heading,
+  .faq-heading {
+    font-size: 1.8rem;
+  }
+
+
+  .happy-grid,
+  .faq-container,
+  .delivery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .smiles-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 14px;
+    padding-bottom: 8px;
+  }
+
+  .smiles-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .smiles-card {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+
+  .favourite-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .happy-card {
+    flex-direction: column;
+  }
+
+  .happy-card-img {
+    max-width: 100%;
+    height: 180px;
+  }
+
+  .newsletter-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .newsletter-right {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
   .hero-cta {
     font-size: 15px;
     border: 2.5px solid var(--alternative-color);
@@ -236,5 +372,123 @@ body {
   .glow-5 {
     top: 73%;
     right: 6%;
+  }
+
+  .soft-banner-inner {
+    flex-direction: column;
+  }
+
+  .new-arrivals-btn {
+    font-size: 15px;
+  }
+
+  .product-badge {
+    font-size: 8px;
+  }
+
+  .add-to-bag-btn {
+    font-size: 14px;
+  }
+
+  .product-title {
+    font-size: 16px;
+  }
+
+  .happy-card-content {
+    flex: none;
+  }
+
+  .new-arrivals-subtitle {
+    font-size: 16px;
+  }
+
+  .eyebrow-text {
+    font-size: 12px;
+  }
+
+  .new-arrivals-btn {
+    font: 10px
+  }
+
+  .new-arrivals-title {
+    font-size: 32px;
+  }
+
+  .new-arrivals-section {
+    background-position: center left;
+    min-height: 125px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+
+  .view-all-link {
+    font-size: 16px;
+  }
+
+  .filter-pill {
+    font-size: 14px;
+  }
+
+  .smiles-stars {
+    font-size: 15px;
+  }
+
+  .smiles-quote {
+    font-size: 17px;
+  }
+
+  .smiles-body {
+    font-size: 15px;
+  }
+
+  .faq-subtext {
+    font-size: 16px;
+  }
+
+  .faq-help-link {
+    font-size: 16px;
+  }
+
+  .faq-question-btn {
+    font-size: 18px;
+  }
+
+  .faq-answer {
+    font-size: 15px;
+  }
+
+  .delivery-title {
+    font-size: 18px;
+  }
+
+  .delivery-subtitle {
+    font-size: 14px;
+  }
+
+  .newsletter-heading {
+    font-size: 24px;
+  }
+
+  .newsletter-subtext {
+    font-size: 14px;
+  }
+
+  .footer-desc {
+    font-size: 14px;
+  }
+
+  .footer-logo img {
+    height: 48px;
+  }
+
+  .footer-story-link {
+    font-size: 12px;
+  }
+
+  .newsletter-btn {
+    font-size: 16px;
+  }
+  .favourite-grid{
+    gap: 10px;
   }
 }
