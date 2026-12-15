@@ -5,6 +5,7 @@ import col3 from '../assets/col3.png';
 import col4 from '../assets/col4.png';
 import col5 from '../assets/col5.png';
 import ballSvg from '../assets/ball.svg';
+import { Link } from 'react-router-dom';
 
 const Home = () => {
     return (
@@ -31,9 +32,9 @@ const Home = () => {
                         <br />
                         fun and trend-setting toys.
                     </p>
-                    <a href="#collections" className="hero-cta">
+                    <Link to="/shop" className="hero-cta">
                         SHOP NOW <FiChevronRight className="cta-arrow" />
-                    </a>
+                    </Link>
                 </div>
 
                 <div className="hero-image-wrap">

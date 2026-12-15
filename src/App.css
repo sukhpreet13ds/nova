@@ -27,6 +27,23 @@ body {
   padding: 0 24px;
 }
 
+::-webkit-scrollbar {
+  width: 3.5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #202139;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #202139ad;
+}
+
 /* EXTRA EXTRA LARGE DESKTOPS */
 @media (max-width: 1800px) {}
 
@@ -49,6 +66,24 @@ body {
   .collection-label-pill {
     font-size: 0.72rem;
     padding: 7px 10px;
+  }
+
+  .shop-products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pd-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-related-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-grid,
+  .contact-grid,
+  .checkout-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -174,12 +209,86 @@ body {
     grid-template-columns: repeat(2, 1fr);
     gap: 28px;
   }
+
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-sidebar {
+    display: none;
+  }
+
+  .mobile-filter-trigger {
+    display: inline-flex;
+  }
+
+  .shop-products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pd-main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-related-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-grid,
+  .contact-grid,
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /*  4. MOBILE (Separate) */
 @media (max-width: 576px) {
   .container {
     padding: 0 16px;
+  }
+
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-sidebar {
+    display: none;
+  }
+
+  .mobile-filter-trigger {
+    display: inline-flex;
+  }
+
+  .shop-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .cart-drawer {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .pd-main-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .pd-delivery-lines {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-related-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .about-grid,
+  .contact-grid,
+  .checkout-grid,
+  .form-row-2,
+  .checkout-row-2 {
+    grid-template-columns: 1fr;
   }
 
   .navbar-links {
@@ -488,7 +597,16 @@ body {
   .newsletter-btn {
     font-size: 16px;
   }
-  .favourite-grid{
+
+  .favourite-grid {
     gap: 10px;
+  }
+
+  .delivery-strip {
+    padding: 30px 0;
+  }
+
+  .about-images {
+    grid-template-columns: 1fr;
   }
 }

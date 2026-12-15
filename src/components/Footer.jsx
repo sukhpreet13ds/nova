@@ -7,7 +7,7 @@ const Footer = () => {
             <div className="container">
                 <div className="footer-top">
                     <div className="footer-brand">
-                        <a href="#home" className="footer-logo">
+                        <a href="/" className="footer-logo">
                             <img src={novaLogo} alt="NOVA" />
                         </a>
                         <p className="footer-desc">
@@ -17,7 +17,7 @@ const Footer = () => {
                             <br />
                             day feel a little brighter.
                         </p>
-                        <a href="#about" className="footer-story-link">
+                        <a href="/about" className="footer-story-link">
                             Discover the NOVA story <FiArrowRight />
                         </a>
                     </div>
@@ -36,7 +36,7 @@ const Footer = () => {
                     <div className="footer-col">
                         <h4 className="footer-col-title">CUSTOMER CARE</h4>
                         <ul className="footer-links">
-                            <li><a href="#contact">Contact us</a></li>
+                            <li><a href="/contact">Contact us</a></li>
                             <li><a href="#delivery">Delivery information</a></li>
                             <li><a href="#returns">Returns &amp; exchanges</a></li>
                             <li><a href="#track">Track your order</a></li>
@@ -47,10 +47,10 @@ const Footer = () => {
                     <div className="footer-col">
                         <h4 className="footer-col-title">EXPLORE NOVA</h4>
                         <ul className="footer-links">
-                            <li><a href="#about">Our story</a></li>
+                            <li><a href="/about">Our story</a></li>
                             <li><a href="#collections">Our collections</a></li>
                             <li><a href="#faq">Care guide</a></li>
-                            <li><a href="#contact">Get in touch</a></li>
+                            <li><a href="/contact">Get in touch</a></li>
                         </ul>
                     </div>
                 </div>
@@ -58,9 +58,8 @@ const Footer = () => {
                 <div className="footer-bottom">
                     <p className="footer-copy">Copyright © 2026 NOVA. All rights reserved.</p>
                     <div className="footer-legal">
-                        <a href="#privacy">Privacy policy</a>
-                        <a href="#terms">Terms of service</a>
-                        <a href="#cookies">Cookie preferences</a>
+                        <a href="/privacy-policy">Privacy policy</a>
+                        <a href="/terms">Terms of service</a>
                     </div>
                 </div>
             </div>

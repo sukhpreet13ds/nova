@@ -1,18 +1,23 @@
 import { useState } from 'react';
+import { Link, NavLink } from 'react-router-dom';
 import { FiSearch, FiUser, FiShoppingCart, FiChevronDown, FiX } from 'react-icons/fi';
+import { useCart } from '../context/CartContext';
 import novaLogo from '../assets/novaLogo.png';
 
 const collectionItems = [
-    { id: 1, title: 'SQUISHIES' },
-    { id: 2, title: 'GAMER TOYS' },
-    { id: 3, title: 'FOOD SQUISHIES' },
-    { id: 4, title: 'CHARACTER TOYS' },
-    { id: 5, title: 'JUMBO SQUISHIES' },
+    { id: 1, title: 'GHOST SQUISHY' },
+    { id: 2, title: 'PEACH SQUISHY' },
+    { id: 3, title: 'CAT PAW SQUISHY' },
+    { id: 4, title: 'DONUT SQUISHY' },
+    { id: 5, title: 'CLOUD SQUISHY' },
+    { id: 6, title: 'GAMER TOYS' },
+    { id: 5, title: 'CHARACTER TOYS' },
 ];
 
 const Navbar = () => {
     const [menuOpen, setMenuOpen] = useState(false);
     const [mobileCollectionsOpen, setMobileCollectionsOpen] = useState(false);
+    const { openCart, totalCount } = useCart();
 
     const closeMenu = () => {
         setMenuOpen(false);
@@ -22,22 +27,24 @@ const Navbar = () => {
     return (
         <header className="navbar-wrapper">
             <nav className="navbar container">
-                <a href="#home" className="navbar-logo">
+                <Link to="/" className="navbar-logo">
                     <img src={novaLogo} alt="NOVA - Trending Toys. Premium Play." />
-                </a>
+                </Link>
 
                 <ul className="navbar-links">
                     <li>
-                        <a href="#home" className="nav-link active">Home</a>
+                        <NavLink to="/" end className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
+                            Home
+                        </NavLink>
                     </li>
                     <li>
-                        <a href="#shop" className="nav-link">
+                        <NavLink to="/shop" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
                             Shop
-                        </a>
+                        </NavLink>
                     </li>
                     <li className="nav-dropdown-item">
                         <a href="#collections" className="nav-link">
-                            Collections <FiChevronDown className="nav-chevron" />
+                            Categories <FiChevronDown className="nav-chevron" />
                         </a>
                         <ul className="desktop-dropdown">
                             {collectionItems.map((item) => (
@@ -50,10 +57,14 @@ const Navbar = () => {
                         </ul>
                     </li>
                     <li>
-                        <a href="#about" className="nav-link">About NOVA</a>
+                        <NavLink to="/about" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
+                            About NOVA
+                        </NavLink>
                     </li>
                     <li>
-                        <a href="#contact" className="nav-link">Contact</a>
+                        <NavLink to="/contact" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
+                            Contact
+                        </NavLink>
                     </li>
                 </ul>
 
@@ -64,9 +75,14 @@ const Navbar = () => {
                     <button type="button" className="icon-btn" aria-label="Account">
                         <FiUser />
                     </button>
-                    <button type="button" className="icon-btn cart-btn" aria-label="Shopping Cart">
+                    <button
+                        type="button"
+                        className="icon-btn cart-btn"
+                        aria-label="Shopping Cart"
+                        onClick={openCart}
+                    >
                         <FiShoppingCart />
-                        <span className="cart-badge">0</span>
+                        <span className="cart-badge">{totalCount}</span>
                     </button>
                     <button
                         type="button"
@@ -101,14 +117,23 @@ const Navbar = () => {
 
                         <ul className="mobile-menu-links">
                             <li>
-                                <a href="#home" className="mobile-nav-link active" onClick={closeMenu}>
+                                <NavLink
+                                    to="/"
+                                    end
+                                    className={({ isActive }) => `mobile-nav-link ${isActive ? 'active' : ''}`}
+                                    onClick={closeMenu}
+                                >
                                     Home
-                                </a>
+                                </NavLink>
                             </li>
                             <li>
-                                <a href="#shop" className="mobile-nav-link" onClick={closeMenu}>
+                                <NavLink
+                                    to="/shop"
+                                    className={({ isActive }) => `mobile-nav-link ${isActive ? 'active' : ''}`}
+                                    onClick={closeMenu}
+                                >
                                     Shop
-                                </a>
+                                </NavLink>
                             </li>
                             <li>
                                 <button
@@ -138,14 +163,22 @@ const Navbar = () => {
                                 )}
                             </li>
                             <li>
-                                <a href="#about" className="mobile-nav-link" onClick={closeMenu}>
+                                <NavLink
+                                    to="/about"
+                                    className={({ isActive }) => `mobile-nav-link ${isActive ? 'active' : ''}`}
+                                    onClick={closeMenu}
+                                >
                                     About NOVA
-                                </a>
+                                </NavLink>
                             </li>
                             <li>
-                                <a href="#contact" className="mobile-nav-link" onClick={closeMenu}>
+                                <NavLink
+                                    to="/contact"
+                                    className={({ isActive }) => `mobile-nav-link ${isActive ? 'active' : ''}`}
+                                    onClick={closeMenu}
+                                >
                                     Contact
-                                </a>
+                                </NavLink>
                             </li>
                         </ul>
                     </div>

@@ -1,9 +1,12 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { FiArrowRight, FiHeart } from 'react-icons/fi';
+import { useCart } from '../context/CartContext';
 import col1 from '../assets/col1.png';
 import fav2 from '../assets/fav2.png';
 import col2 from '../assets/col2.png';
 import fav1 from '../assets/fav1.png';
+import { Link } from 'react-router-dom';
 
 const filters = ['All favourites', 'Under $15', 'Jumbo joy'];
 
@@ -13,6 +16,7 @@ const products = [
         badge: 'FAN FAVOURITE',
         title: 'Jumbo Astronaut Squishy',
         subtitle: 'Space explorer · Jumbo',
+        price: 249,
         image: col1,
         category: 'Jumbo joy',
     },
@@ -21,6 +25,7 @@ const products = [
         badge: 'SO SOFT',
         title: 'Happy Peach Squishy',
         subtitle: 'Slow-rise · Original',
+        price: 159,
         image: fav2,
         category: 'Under $15',
     },
@@ -29,6 +34,7 @@ const products = [
         badge: 'TRENDING',
         title: 'Gamer Controller Squishy',
         subtitle: 'Desk buddy · Original',
+        price: 299,
         image: col2,
         category: 'Under $15',
     },
@@ -37,6 +43,7 @@ const products = [
         badge: 'GIFT PICK',
         title: 'Little Ghost Squishy',
         subtitle: 'Pocket companion · Mini',
+        price: 179,
         image: fav1,
         category: 'Under $15',
     },
@@ -44,6 +51,8 @@ const products = [
 
 const MeetNextFavourite = () => {
     const [activeFilter, setActiveFilter] = useState('All favourites');
+    const { addToCart } = useCart();
+    const navigate = useNavigate();
 
     const visibleProducts =
         activeFilter === 'All favourites'
@@ -56,9 +65,9 @@ const MeetNextFavourite = () => {
                 <p className="eyebrow-text">THE EVERYDAY JOY EDIT</p>
                 <div className="favourite-header">
                     <h2 className="favourite-heading">MEET YOUR NEXT FAVOURITE</h2>
-                    <a href="#collections" className="view-all-link">
+                    <Link to="/shop" className="view-all-link">
                         View all toys <FiArrowRight className="view-all-arrow"/>
-                    </a>
+                    </Link>
                 </div>
 
                 <div className="filter-pills">
@@ -76,7 +85,11 @@ const MeetNextFavourite = () => {
 
                 <div className="favourite-grid">
                     {visibleProducts.map((item) => (
-                        <div key={item.id} className="product-card">
+                        <div
+                            key={item.id}
+                            className="product-card clickable-card"
+                            onClick={() => navigate('/product')}
+                        >
                             <div className="product-img-wrap">
                                 <span className="product-badge">{item.badge}</span>
                                 <button
@@ -91,7 +104,21 @@ const MeetNextFavourite = () => {
                             <div className="product-info">
                                 <h3 className="product-title">{item.title}</h3>
                                 <p className="product-subtitle">{item.subtitle}</p>
-                                <button type="button" className="add-to-bag-btn">
+                                <p className="product-price">R {item.price}</p>
+                                <button
+                                    type="button"
+                                    className="add-to-bag-btn"
+                                    onClick={(e) => {
+                                        e.stopPropagation();
+                                        addToCart({
+                                            id: item.id,
+                                            name: item.title,
+                                            price: item.price,
+                                            image: item.image,
+                                            size: item.subtitle,
+                                        });
+                                    }}
+                                >
                                     + Add to bag
                                 </button>
                             </div>
