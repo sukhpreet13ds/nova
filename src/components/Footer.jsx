@@ -8,9 +8,9 @@ const Footer = () => {
             <div className="container">
                 <div className="footer-top">
                     <div className="footer-brand">
-                        <a href="/" className="footer-logo">
+                        <Link to="/" className="footer-logo">
                             <img src={novaLogo} alt="NOVA" />
-                        </a>
+                        </Link>
                         <p className="footer-desc">
                             Trending toys. Premium play.
                             <br />
@@ -18,40 +18,40 @@ const Footer = () => {
                             <br />
                             day feel a little brighter.
                         </p>
-                        <a href="/about" className="footer-story-link">
+                        <Link to="/about" className="footer-story-link">
                             Discover the NOVA story <FiArrowRight />
-                        </a>
+                        </Link>
                     </div>
 
                     <div className="footer-col">
                         <h4 className="footer-col-title">SHOP</h4>
                         <ul className="footer-links">
-                            <li><a href="#next-favourite">All toys</a></li>
-                            <li><a href="#new-arrivals">New arrivals</a></li>
-                            <li><a href="#collections">Squishies</a></li>
-                            <li><a href="#collections">Gamer toys</a></li>
-                            <li><a href="#happy">Gift ideas</a></li>
+                            <li><Link to="/shop">All toys</Link></li>
+                            <li><Link to="#new-arrivals">New arrivals</Link></li>
+                            <li><Link to="#collections">Squishies</Link></li>
+                            <li><Link to="#collections">Gamer toys</Link></li>
+                            <li><Link to="#happy">Gift ideas</Link></li>
                         </ul>
                     </div>
 
                     <div className="footer-col">
                         <h4 className="footer-col-title">CUSTOMER CARE</h4>
                         <ul className="footer-links">
-                            <li><a href="/contact">Contact us</a></li>
-                            <li><a href="#delivery">Delivery information</a></li>
-                            <li><a href="#returns">Returns &amp; exchanges</a></li>
-                            <li><a href="#track">Track your order</a></li>
-                            <li><a href="#faq">FAQs</a></li>
+                            <li><Link to="/contact">Contact us</Link></li>
+                            <li><Link to="#delivery">Delivery information</Link></li>
+                            <li><Link to="#returns">Returns &amp; exchanges</Link></li>
+                            <li><Link to="#track">Track your order</Link></li>
+                            <li><Link to="#faq">FAQs</Link></li>
                         </ul>
                     </div>
 
                     <div className="footer-col">
                         <h4 className="footer-col-title">EXPLORE NOVA</h4>
                         <ul className="footer-links">
-                            <li><a href="/about">Our story</a></li>
-                            <li><a href="#collections">Our collections</a></li>
-                            <li><a href="#faq">Care guide</a></li>
-                            <li><a href="/contact">Get in touch</a></li>
+                            <li><Link to="/about">Our story</Link></li>
+                            <li><Link to="#collections">Our collections</Link></li>
+                            <li><Link to="#faq">Care guide</Link></li>
+                            <li><Link to="/contact">Get in touch</Link></li>
                         </ul>
                     </div>
                 </div>

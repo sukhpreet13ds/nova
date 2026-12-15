@@ -1,7 +1,7 @@
 import { FiArrowRight } from 'react-icons/fi';
 import col2 from '../assets/col2.png';
 import col3 from '../assets/col3.png';
-
+import { Link } from 'react-router-dom';
 const happyCards = [
     {
         id: 1,
@@ -30,9 +30,9 @@ const FindTheirHappy = () => {
 
                 <div className="happy-grid">
                     {happyCards.map((card) => (
-                        <a
+                        <Link
                             key={card.id}
-                            href={`#happy-${card.variant}`}
+                            to={`#happy-${card.variant}`}
                             className={`happy-card happy-card-${card.variant}`}
                         >
                             <div className="happy-card-content">
@@ -45,7 +45,7 @@ const FindTheirHappy = () => {
                             <div className="happy-card-img">
                                 <img src={card.image} alt={card.title} />
                             </div>
-                        </a>
+                        </Link>
                     ))}
                 </div>
             </div>

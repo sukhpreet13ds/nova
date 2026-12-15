@@ -1,6 +1,6 @@
 import { FiChevronRight } from 'react-icons/fi';
 import newBG from '../assets/newBG.png';
-
+import { Link } from 'react-router-dom';
 const NewArrivals = () => {
     return (
         <section
@@ -20,9 +20,9 @@ const NewArrivals = () => {
                         <br />
                         squishy collection.
                     </p>
-                    <a href="#popular-collection" className="hero-cta pers-cta">
+                    <Link to="#popular-collection" className="hero-cta pers-cta">
                         EXPLORE NOW <FiChevronRight className="cta-arrow" />
-                    </a>
+                    </Link>
                 </div>
             </div>
         </section>

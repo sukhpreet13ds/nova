@@ -43,15 +43,15 @@ const Navbar = () => {
                         </NavLink>
                     </li>
                     <li className="nav-dropdown-item">
-                        <a href="#collections" className="nav-link">
+                        <Link to="#collections" className="nav-link">
                             Categories <FiChevronDown className="nav-chevron" />
-                        </a>
+                        </Link>
                         <ul className="desktop-dropdown">
                             {collectionItems.map((item) => (
                                 <li key={item.id}>
-                                    <a href={`#collection-${item.id}`} className="dropdown-link">
+                                    <Link to={`#collection-${item.id}`} className="dropdown-link">
                                         {item.title}
-                                    </a>
+                                    </Link>
                                 </li>
                             ))}
                         </ul>
@@ -102,9 +102,9 @@ const Navbar = () => {
                 <div className="mobile-menu-overlay" onClick={closeMenu}>
                     <div className="mobile-menu-panel" onClick={(e) => e.stopPropagation()}>
                         <div className="mobile-menu-header">
-                            <a href="#home" className="navbar-logo" onClick={closeMenu}>
+                            <Link to="/home" className="navbar-logo" onClick={closeMenu}>
                                 <img src={novaLogo} alt="NOVA" />
-                            </a>
+                            </Link>
                             <button
                                 type="button"
                                 className="icon-btn mobile-close-btn"
@@ -150,13 +150,13 @@ const Navbar = () => {
                                     <ul className="mobile-dropdown-list">
                                         {collectionItems.map((item) => (
                                             <li key={item.id}>
-                                                <a
-                                                    href={`#collection-${item.id}`}
+                                                <Link
+                                                    to={`#collection-${item.id}`}
                                                     className="mobile-dropdown-link"
                                                     onClick={closeMenu}
                                                 >
                                                     {item.title}
-                                                </a>
+                                                </Link>
                                             </li>
                                         ))}
                                     </ul>

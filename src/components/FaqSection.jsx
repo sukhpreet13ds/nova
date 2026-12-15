@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { FiArrowRight, FiPlus, FiMinus } from 'react-icons/fi';
-
+import { Link } from 'react-router-dom';
 const faqs = [
     {
         id: 1,
@@ -50,9 +50,9 @@ const FaqSection = () => {
                         <br />
                         your next little pick-me-up.
                     </p>
-                    <a href="#help" className="faq-help-link">
+                    <Link to="#help" className="faq-help-link">
                         Visit the help centre <FiArrowRight />
-                    </a>
+                    </Link>
                 </div>
 
                 <div className="faq-right">
