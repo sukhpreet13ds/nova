@@ -239,6 +239,77 @@ body {
   .checkout-grid {
     grid-template-columns: 1fr;
   }
+
+  .soft-banner-inner {
+    flex-direction: column;
+  }
+
+  .new-arrivals-text {
+    font-size: 30px;
+  }
+
+  .new-arrivals-btn {
+    font-size: 18px;
+  }
+
+  .favourite-heading {
+    font-size: 30px;
+  }
+
+  .view-all-link,
+  .faq-question-btn {
+    font-size: 18px;
+  }
+
+  .product-badge {
+    font-size: 10px;
+  }
+
+  .add-to-bag-btn,
+  .faq-answer {
+    font-size: 14px;
+  }
+
+  .happy-heading,
+  .smiles-heading,
+  .faq-heading {
+    font-size: 38px;
+  }
+
+  .happy-card-title {
+    font-size: 24px;
+  }
+
+  .delivery-title {
+    font-size: 18px;
+  }
+
+  .newsletter-heading {
+    font-size: 30px;
+  }
+
+  .new-arrivals-title {
+    font-size: 52px;
+  }
+
+  .new-arrivals-subtitle {
+    font-size: 18px;
+  }
+
+  .new-arrivals-section {
+    background-position: center left;
+    min-height: 338px;
+  }
+
+  .feature-label {
+    font-size: 14px;
+  }
+    .pd-title {
+    font-size: 32px;
+  }
+  .pd-price-current{
+    font-size: 25px;
+  }
 }
 
 /*  4. MOBILE (Separate) */
@@ -625,13 +696,17 @@ body {
   .pd-spec-table th {
     width: 156px;
   }
-  .shop-heading{
+
+  .shop-heading {
     font-size: 24px;
   }
-  .contact-info-card, .contact-form-card{
+
+  .contact-info-card,
+  .contact-form-card {
     padding: 20px;
   }
-  .page-hero-title{
+
+  .page-hero-title {
     font-size: 36px;
   }
 }
