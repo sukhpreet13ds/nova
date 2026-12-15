@@ -365,7 +365,7 @@ body {
   }
 
   .navbar-logo img {
-    height: 70px;
+    height: 64px;
   }
 
   .new-arrivals-inner {
@@ -607,6 +607,31 @@ body {
   }
 
   .about-images {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pd-title {
+    font-size: 24px;
+  }
+
+  .pd-price-current {
+    font-size: 20px;
+  }
+
+  .pd-details-section {
+    padding: 20px;
+  }
+
+  .pd-spec-table th {
+    width: 156px;
+  }
+  .shop-heading{
+    font-size: 24px;
+  }
+  .contact-info-card, .contact-form-card{
+    padding: 20px;
+  }
+  .page-hero-title{
+    font-size: 36px;
   }
 }

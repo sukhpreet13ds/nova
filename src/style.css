@@ -1589,14 +1589,12 @@ font-size: 20px;
     display: none;
     align-items: center;
     justify-content: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 10px;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    background-color: var(--secondary-color);
+    /* border-radius: 10px; */
+    border: none;
     color: var(--alternative-color);
-    font-size: 1.15rem;
+    font-size: 20px;
     cursor: pointer;
+    background-color: transparent;
 }
 
 .shop-layout {
@@ -2669,9 +2667,9 @@ font-size: 20px;
 .form-group select,
 .form-group textarea {
     background-color: var(--primary-color);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 10px;
-    padding: 10px 14px;
+    border: none;
+    border-radius: 4px;
+    padding: 15px 14px;
     color: #ffffff;
     font-family: var(--font-inter);
     font-size: 0.86rem;

@@ -76,7 +76,7 @@ const Contact = () => {
 
                         <form className="contact-form-card" onSubmit={handleSubmit}>
                             <div className="form-group">
-                                <label htmlFor="contact-name">Full Name</label>
+                                <label htmlFor="contact-name">Full Name <span style={{ color: 'red' }}>*</span></label>
                                 <input
                                     id="contact-name"
                                     type="text"
@@ -89,7 +89,7 @@ const Contact = () => {
 
                             <div className="form-row-2">
                                 <div className="form-group">
-                                    <label htmlFor="contact-email">Email Address</label>
+                                    <label htmlFor="contact-email">Email Address <span style={{ color: 'red' }}>*</span></label>
                                     <input
                                         id="contact-email"
                                         type="email"
@@ -100,7 +100,7 @@ const Contact = () => {
                                     />
                                 </div>
                                 <div className="form-group">
-                                    <label htmlFor="contact-phone">Contact Number</label>
+                                    <label htmlFor="contact-phone">Contact Number <span style={{ color: 'red' }}>*</span></label>
                                     <input
                                         id="contact-phone"
                                         type="tel"
@@ -113,7 +113,7 @@ const Contact = () => {
                             </div>
 
                             <div className="form-group">
-                                <label htmlFor="contact-inquiry">Inquiry Type</label>
+                                <label htmlFor="contact-inquiry">Inquiry Type <span style={{ color: 'red' }}>*</span></label>
                                 <select
                                     id="contact-inquiry"
                                     value={formData.inquiry}

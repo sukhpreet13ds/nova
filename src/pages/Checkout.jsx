@@ -26,7 +26,6 @@ const Checkout = () => {
     return (
         <section className="checkout-page">
             <div className="container">
-                <p className="checkout-eyebrow">GUEST CHECKOUT</p>
                 <h1 className="checkout-heading">Delivery &amp; Payment</h1>
 
                 <div className="checkout-grid">
