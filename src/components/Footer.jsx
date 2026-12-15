@@ -1,5 +1,6 @@
 import { FiArrowRight } from 'react-icons/fi';
 import novaLogo from '../assets/novaLogo.png';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
     return (
@@ -58,8 +59,8 @@ const Footer = () => {
                 <div className="footer-bottom">
                     <p className="footer-copy">Copyright © 2026 NOVA. All rights reserved.</p>
                     <div className="footer-legal">
-                        <a href="/privacy-policy">Privacy policy</a>
-                        <a href="/terms">Terms of service</a>
+                        <Link to="/privacy-policy">Privacy policy</Link>
+                        <Link to="/terms">Terms of service</Link>
                     </div>
                 </div>
             </div>
