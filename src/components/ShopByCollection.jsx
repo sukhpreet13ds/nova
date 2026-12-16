@@ -4,7 +4,7 @@ import col2 from '../assets/col2.png';
 import col3 from '../assets/col3.png';
 import col4 from '../assets/col4.png';
 import col5 from '../assets/col5.png';
-
+import { Link } from 'react-router-dom';
 const collections = [
     { id: 1, title: 'SQUISHIES', image: col1 },
     { id: 2, title: 'GAMER TOYS', image: col2 },
@@ -25,7 +25,7 @@ const ShopByCollection = () => {
 
                 <div className="collection-grid">
                     {collections.map((item) => (
-                        <a key={item.id} href={`#collection-${item.id}`} className="collection-card">
+                        <Link key={item.id} to={"/category"} className="collection-card">
                             <div className="collection-img-box">
                                 <img src={item.image} alt={item.title} />
                             </div>
@@ -33,7 +33,7 @@ const ShopByCollection = () => {
                                 <span>{item.title}</span>
                                 <FiChevronRight className="pill-arrow" />
                             </div>
-                        </a>
+                        </Link>
                     ))}
                 </div>
             </div>

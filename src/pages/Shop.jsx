@@ -233,6 +233,21 @@ const Shop = () => {
                     </aside>
 
                     <div className="shop-products-wrap">
+                        <div className="shop-feature-banner">
+                            <div className="shop-feature-text">
+                                <span className="eyebrow-text">CURATED PICKS</span>
+                                <h2 className="shop-feature-title">SQUEEZE MORE JOY INTO EVERY DAY</h2>
+                                <p className="shop-feature-sub">
+                                    Explore slow-rise squishies, gamer buddies &amp; gift-ready collectibles.
+                                </p>
+                            </div>
+                            <div className="shop-feature-thumbs">
+                                <img src={col1} alt="Astronaut Squishy" />
+                                <img src={col4} alt="Unicorn Squishy" />
+                                <img src={fav1} alt="Ghost Squishy" />
+                            </div>
+                        </div>
+
                         <div className="shop-products-grid">
                             {paginatedProducts.map((product) => (
                                 <div

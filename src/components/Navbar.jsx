@@ -5,13 +5,11 @@ import { useCart } from '../context/CartContext';
 import novaLogo from '../assets/novaLogo.png';
 
 const collectionItems = [
-    { id: 1, title: 'GHOST SQUISHY' },
-    { id: 2, title: 'PEACH SQUISHY' },
-    { id: 3, title: 'CAT PAW SQUISHY' },
-    { id: 4, title: 'DONUT SQUISHY' },
-    { id: 5, title: 'CLOUD SQUISHY' },
-    { id: 6, title: 'GAMER TOYS' },
-    { id: 5, title: 'CHARACTER TOYS' },
+    { id: 1, title: 'SQUISHIES' },
+    { id: 2, title: 'GAMER TOYS' },
+    { id: 3, title: 'FOOD SQUISHIES' },
+    { id: 4, title: 'CHARACTER TOYS' },
+    { id: 5, title: 'JUMBO SQUISHIES' },
 ];
 
 const Navbar = () => {
@@ -49,7 +47,7 @@ const Navbar = () => {
                         <ul className="desktop-dropdown">
                             {collectionItems.map((item) => (
                                 <li key={item.id}>
-                                    <Link to={`#collection-${item.id}`} className="dropdown-link">
+                                    <Link to={"/category"} className="dropdown-link">
                                         {item.title}
                                     </Link>
                                 </li>
