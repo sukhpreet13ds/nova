@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { FiSearch, FiUser, FiShoppingCart, FiChevronDown, FiX } from 'react-icons/fi';
 import { useCart } from '../context/CartContext';
 import novaLogo from '../assets/novaLogo.png';
@@ -15,7 +15,17 @@ const collectionItems = [
 const Navbar = () => {
     const [menuOpen, setMenuOpen] = useState(false);
     const [mobileCollectionsOpen, setMobileCollectionsOpen] = useState(false);
+    const [searchOpen, setSearchOpen] = useState(false);
+    const [searchQuery, setSearchQuery] = useState('');
     const { openCart, totalCount } = useCart();
+    const navigate = useNavigate();
+
+    const handleSearchSubmit = (e) => {
+        e.preventDefault();
+        setSearchOpen(false);
+        setSearchQuery('');
+        navigate('/shop');
+    };
 
     const closeMenu = () => {
         setMenuOpen(false);
@@ -67,10 +77,20 @@ const Navbar = () => {
                 </ul>
 
                 <div className="navbar-actions">
-                    <button type="button" className="icon-btn" aria-label="Search">
+                    <button
+                        type="button"
+                        className="icon-btn"
+                        aria-label="Search"
+                        onClick={() => setSearchOpen(true)}
+                    >
                         <FiSearch />
                     </button>
-                    <button type="button" className="icon-btn" aria-label="Account">
+                    <button
+                        type="button"
+                        className="icon-btn"
+                        aria-label="Account"
+                        onClick={() => navigate('/login')}
+                    >
                         <FiUser />
                     </button>
                     <button
@@ -179,6 +199,32 @@ const Navbar = () => {
                                 </NavLink>
                             </li>
                         </ul>
+                    </div>
+                </div>
+            )}
+
+            {searchOpen && (
+                <div className="search-modal-overlay" onClick={() => setSearchOpen(false)}>
+                    <div className="search-modal-box" onClick={(e) => e.stopPropagation()}>
+                        <form className="search-modal-form" onSubmit={handleSearchSubmit}>
+                            <FiSearch className="search-modal-icon" />
+                            <input
+                                type="text"
+                                placeholder="Search squishies, gamer toys, gifts..."
+                                value={searchQuery}
+                                onChange={(e) => setSearchQuery(e.target.value)}
+                                autoFocus
+                                className="search-modal-input"
+                            />
+                            <button
+                                type="button"
+                                className="search-modal-close"
+                                aria-label="Close Search"
+                                onClick={() => setSearchOpen(false)}
+                            >
+                                <FiX />
+                            </button>
+                        </form>
                     </div>
                 </div>
             )}

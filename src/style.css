@@ -2721,7 +2721,6 @@ font-size: 20px;
 }
 
 .checkout-heading {
-    font-family: Georgia, serif;
     font-size: 2.1rem;
     font-weight: 500;
     color: #111827;
@@ -2743,7 +2742,6 @@ font-size: 20px;
 }
 
 .checkout-card-title {
-    font-family: Georgia, serif;
     font-size: 1.2rem;
     font-weight: 500;
     color: #111827;
@@ -3242,4 +3240,433 @@ font-size: 20px;
     object-fit: cover;
     border: 1px solid rgba(237, 207, 128, 0.35);
     background-color: var(--secondary-color);
+}
+
+
+/* ========================
+   SEARCH MODAL (Navbar)
+======================== */
+.search-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(5, 8, 18, 0.55);
+    backdrop-filter: blur(8px);
+    z-index: 350;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.search-modal-box {
+    width: 100%;
+    max-width: 580px;
+    background-color: var(--secondary-color);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 16px;
+    padding: 10px 16px;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.5);
+}
+
+.search-modal-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-modal-icon {
+    color: var(--alternative-color);
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.search-modal-input {
+    flex: 1;
+    background: none;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-family: var(--font-inter);
+    font-size: 1rem;
+    padding: 10px 0;
+}
+
+.search-modal-input::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.search-modal-close {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 1.3rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* ========================
+   AUTH PAGES (Login / Register / Forgot)
+======================== */
+.auth-page {
+    background-color: var(--primary-color);
+    padding: 64px 0 84px;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+}
+
+.auth-container {
+    max-width: 480px;
+}
+
+.auth-container-wide {
+    max-width: 680px !important;
+}
+.para-container-wide{
+max-width: 880px !important;
+}
+.auth-card {
+    background-color: var(--secondary-color);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 18px;
+    padding: 32px;
+}
+
+.auth-heading {
+    font-family: var(--font-oswald);
+    font-size: 2.1rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.auth-row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.auth-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.auth-field label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.auth-field input,
+.auth-field textarea {
+    background-color: var(--primary-color);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 5px;
+    padding: 16px 14px;
+    color: #ffffff;
+    font-family: var(--font-inter);
+    font-size: 0.86rem;
+    outline: none;
+}
+
+.auth-links-row {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.auth-link {
+    color: var(--alternative-color);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 500;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}
+
+.auth-submit-btn {
+    margin-top: 4px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 999px;
+    border: none;
+    background-color: var(--alternative-color);
+    color: var(--secondary-color);
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.auth-switch {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.84rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.auth-success-msg {
+    font-size: 0.82rem;
+    color: #86efac;
+}
+
+/* ========================
+   PROFILE PAGE
+======================== */
+.profile-page {
+    background-color: #f6f6f4;
+    color: #111827;
+    padding: 48px 0 80px;
+    min-height: 75vh;
+}
+
+.profile-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.profile-welcome {
+    font-size: 2.1rem;
+    font-weight: 500;
+    color: #111827;
+    margin-bottom: 28px;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.profile-sidebar {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-tab-btn {
+    width: 100%;
+    padding: 14px 18px;
+    background: #ffffff;
+    border: none;
+    border-bottom: 1px solid #e5e7eb;
+    color: #111827;
+    font-family: var(--font-inter);
+    font-size: 0.86rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.profile-tab-btn:last-child {
+    border-bottom: none;
+}
+
+.profile-tab-btn.active {
+    background-color: #111827;
+    color: #ffffff;
+}
+
+.profile-logout-btn {
+    color: #dc2626;
+}
+
+.profile-content-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 28px;
+}
+
+.profile-card-heading {
+    font-size: 1.35rem;
+    font-weight: 500;
+    color: #111827;
+    margin-bottom: 20px;
+}
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.profile-row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.profile-field label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.profile-field input,
+.profile-field textarea {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-family: var(--font-inter);
+    font-size: 0.86rem;
+    color: #111827;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.input-disabled {
+    background-color: #f3f4f6 !important;
+    color: #6b7280 !important;
+    cursor: not-allowed;
+}
+
+.profile-saved-msg {
+    font-size: 0.84rem;
+    color: #16a34a;
+    font-weight: 500;
+}
+
+.profile-save-btn {
+    margin-top: 6px;
+    align-self: flex-start;
+    padding: 11px 24px;
+    border-radius: 999px;
+    border: none;
+    background-color: #111827;
+    color: #ffffff;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Orders Table */
+.orders-table-wrap {
+    overflow-x: auto;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.86rem;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.orders-table th {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+}
+
+.order-id-cell,
+.order-total-cell {
+    font-weight: 600;
+    color: #111827;
+}
+
+.order-status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+}
+
+.status-delivered {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.status-shipped {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+
+/* Auth Light Theme + Textarea Resize Fix */
+.auth-page {
+    background-color: #f6f6f4;
+    color: #111827;
+}
+
+.auth-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+}
+
+.auth-heading {
+    font-weight: 500;
+    color: #111827;
+}
+
+.auth-field label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.auth-field input,
+.auth-field textarea {
+    width: 100%;
+    max-width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 10px 12px;
+    color: #111827;
+}
+
+.auth-field textarea {
+    resize: vertical;
+}
+
+.auth-link {
+    color: #111827;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.auth-submit-btn {
+    background-color: #111827;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.auth-switch {
+    color: #6b7280;
+}
+
+.auth-success-msg {
+    color: #16a34a;
 }

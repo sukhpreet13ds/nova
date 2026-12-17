@@ -86,7 +86,8 @@ body {
 
   .about-grid,
   .contact-grid,
-  .checkout-grid {
+  .checkout-grid,
+  .profile-layout {
     grid-template-columns: 1fr;
   }
 }
@@ -391,7 +392,10 @@ body {
   .contact-grid,
   .checkout-grid,
   .form-row-2,
-  .checkout-row-2 {
+  .checkout-row-2,
+  .auth-row-2,
+  .profile-layout,
+  .profile-row-2 {
     grid-template-columns: 1fr;
   }
 

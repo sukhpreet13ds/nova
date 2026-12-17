@@ -11,6 +11,12 @@ import Checkout from './pages/Checkout';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsConditions from './pages/TermsConditions';
 import Category from './pages/Category';
+import Login from './pages/Login';
+import Register from './pages/Register';
+import ForgotPassword from './pages/ForgotPassword';
+import Profile from './pages/Profile';
+import DeliveryInfo from './pages/DeliveryInfo';
+import ReturnsExchanges from './pages/ReturnsExchanges';
 import CartDrawer from './components/CartDrawer';
 import { CartProvider } from './context/CartContext';
 import FeaturesStrip from './components/FeaturesStrip';
@@ -127,6 +133,12 @@ function App() {
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
               <Route path="/terms" element={<TermsConditions />} />
               <Route path="/category" element={<Category />} />
+              <Route path="/login" element={<Login />} />
+              <Route path="/register" element={<Register />} />
+              <Route path="/forgot-password" element={<ForgotPassword />} />
+              <Route path="/profile" element={<Profile />} />
+              <Route path="/delivery-info" element={<DeliveryInfo />} />
+              <Route path="/returns" element={<ReturnsExchanges />} />
             </Routes>
           </main>
           <Footer />

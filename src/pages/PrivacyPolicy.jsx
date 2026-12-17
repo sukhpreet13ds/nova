@@ -1,7 +1,7 @@
 const PrivacyPolicy = () => {
     return (
         <section className="legal-page">
-            <div className="container legal-container">
+            <div className="container legal-container para-container-wide">
                 <h1>PRIVACY POLICY</h1>
                 <p className="legal-updated">Last Updated: 15 December 2026</p>
 
