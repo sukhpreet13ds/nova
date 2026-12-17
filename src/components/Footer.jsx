@@ -27,10 +27,8 @@ const Footer = () => {
                         <h4 className="footer-col-title">SHOP</h4>
                         <ul className="footer-links">
                             <li><Link to="/shop">All toys</Link></li>
-                            <li><Link to="#new-arrivals">New arrivals</Link></li>
-                            <li><Link to="#collections">Squishies</Link></li>
-                            <li><Link to="#collections">Gamer toys</Link></li>
-                            <li><Link to="#happy">Gift ideas</Link></li>
+                            <li><Link to="/category">Squishies</Link></li>
+                            <li><Link to="/category">Gamer toys</Link></li>
                         </ul>
                     </div>
 
@@ -38,10 +36,9 @@ const Footer = () => {
                         <h4 className="footer-col-title">CUSTOMER CARE</h4>
                         <ul className="footer-links">
                             <li><Link to="/contact">Contact us</Link></li>
-                            <li><Link to="#delivery">Delivery information</Link></li>
-                            <li><Link to="#returns">Returns &amp; exchanges</Link></li>
-                            <li><Link to="#track">Track your order</Link></li>
-                            <li><Link to="#faq">FAQs</Link></li>
+                            <li><Link to="/delivery-info">Delivery information</Link></li>
+                            <li><Link to="/returns">Returns &amp; exchanges</Link></li>
+                            <li><Link to="/profile">Track your order</Link></li>
                         </ul>
                     </div>
 
@@ -49,8 +46,7 @@ const Footer = () => {
                         <h4 className="footer-col-title">EXPLORE NOVA</h4>
                         <ul className="footer-links">
                             <li><Link to="/about">Our story</Link></li>
-                            <li><Link to="#collections">Our collections</Link></li>
-                            <li><Link to="#faq">Care guide</Link></li>
+                            <li><Link to="/category">Our collections</Link></li>
                             <li><Link to="/contact">Get in touch</Link></li>
                         </ul>
                     </div>
